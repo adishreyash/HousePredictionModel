@@ -1,0 +1,2 @@
+2026-06-20 10:54:55,611 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
