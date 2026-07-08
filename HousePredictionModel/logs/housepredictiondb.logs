@@ -1,2 +1,13 @@
 2026-06-20 10:54:55,611 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (1045, "Access denied for user 'student'@'localhost' (using password: YES)")
 (Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-20 12:26:10,569 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: name 'pd' is not defined
+2026-06-20 12:28:25,305 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: name 'pd' is not defined
+2026-06-20 12:28:44,942 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-20 20:08:01,028 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-20 20:09:15,473 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-20 20:11:13,415 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: (pymysql.err.OperationalError) (2003, "Can't connect to MySQL server on '123@localhost' ([Errno 11003] getaddrinfo failed)")
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-06-20 20:13:40,833 - ERROR - Error ingesting House Price Prediction Dataset.csv in db: Could not reflect: requested table(s) not available in Engine(mysql+pymysql://root:***@localhost/housepriceprediction): (House Price Prediction Dataset)
